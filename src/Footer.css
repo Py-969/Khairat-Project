@@ -1,0 +1,39 @@
+/* Animated Gradient Background */
+.footer-animated {
+  background: linear-gradient(-45deg, #6a11cb, #2575fc, #ff416c, #ffb199);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+  color: white;
+}
+
+/* Gradient animation keyframes */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Social icon hover effect */
+.social-icon {
+  color: white;
+  font-size: 1.5rem;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-icon:hover {
+  color: #ffd700; /* Gold highlight */
+  transform: scale(1.2);
+}
+
+/* Smooth hover for links */
+.link-hover:hover {
+  text-decoration: underline;
+  color: #ffd700;
+  transition: color 0.3s;
+}
